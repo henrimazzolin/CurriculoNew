@@ -14,7 +14,7 @@
 
 html, body {
     min-height: 100vh;
-    background-color: var(--cor-padrao)
+    background-color: var(--cor-padrao);
 }
 
 main {
@@ -157,4 +157,46 @@ svg {
     height: 100%;
     background-color: var(--cor-padrao);
 }
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 24px;
+    margin: 16px auto;
+    max-width: 1100px;
+    background-color: white;
+    font-size: 0.9rem;
+    color: #555;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.social-media {
+    display: flex;
+    gap: 16px;
+}
+
+.social-media a {
+    color: var(--cor-padrao);
+    display: flex;
+    transition: opacity 0.2s;
+}
+
+.social-media a:hover {
+    opacity: 0.6;
+}
+
+.social-media svg {
+    width: 24px;
+    height: 24px;
+    margin: 0;
+}
+
+.footer-email {
+    font-size: 0.85rem;
+    color: #888;
+}
+
 
